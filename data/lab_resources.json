@@ -1,0 +1,1 @@
+{"computers":[{"computer_id":"LAB-PC-01","ram_gb":8,"cpu_cores":4,"gpu_slots":1,"storage_gb":256},{"computer_id":"LAB-PC-02","ram_gb":8,"cpu_cores":4,"gpu_slots":1,"storage_gb":256},{"computer_id":"LAB-PC-03","ram_gb":8,"cpu_cores":4,"gpu_slots":1,"storage_gb":256}],"shared_resources":{"printers":2}}

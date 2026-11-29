@@ -1,0 +1,7 @@
+[
+ {"process_id":"P01","student_id":"S01","application":"VS Code","arrival_time":0,"burst_time":7,"priority":1,"memory_gb":2,"disk_request_mb":500,"resources":{"printer":0,"gpu":0}},
+ {"process_id":"P02","student_id":"S02","application":"Android Studio","arrival_time":1,"burst_time":12,"priority":2,"memory_gb":4,"disk_request_mb":1200,"resources":{"printer":0,"gpu":1}},
+ {"process_id":"P03","student_id":"S03","application":"MATLAB","arrival_time":2,"burst_time":9,"priority":1,"memory_gb":3,"disk_request_mb":800,"resources":{"printer":0,"gpu":1}},
+ {"process_id":"P04","student_id":"S04","application":"Chrome","arrival_time":3,"burst_time":4,"priority":3,"memory_gb":1,"disk_request_mb":250,"resources":{"printer":0,"gpu":0}},
+ {"process_id":"P05","student_id":"S05","application":"Database Server","arrival_time":4,"burst_time":10,"priority":2,"memory_gb":4,"disk_request_mb":1600,"resources":{"printer":0,"gpu":0}}
+]

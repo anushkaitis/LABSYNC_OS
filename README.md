@@ -1,4 +1,4 @@
-# LabSync 2.0 — Phase 2, 3 and 4
+# LabSync 
 Educational operating-systems algorithm simulator.
 
 ## Setup (Windows PowerShell)
